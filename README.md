@@ -3,11 +3,11 @@
 A short guide (Kannada, with English terms) to making animated reels like the ones on Instagram **@kaliyona_ai**: no camera, no video editor.
 
 1. Install Claude Code
-2. Install Remotion
-3. Give 3–4 reference videos
+2. Install Remotion, FFmpeg and yt-dlp
+3. Give 3–4 reference videos (downloaded with yt-dlp)
 4. Sign up to ElevenLabs for the voice
 5. Add the ElevenLabs API key
-6. Start creating
+6. Start creating, then save your method as a Claude Code skill
 
 Page 3: paid 1:1 mentorship (₹499 / 30 min) on Topmate: https://topmate.io/kaliyona_ai/2471760
 
