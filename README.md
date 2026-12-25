@@ -9,7 +9,9 @@ A short guide (Kannada, with English terms) to making animated reels like the on
 5. Add the ElevenLabs API key
 6. Start creating, then save your method as a Claude Code skill
 
-Page 3: paid 1:1 mentorship (₹499 / 30 min) on Topmate: https://topmate.io/kaliyona_ai/2471760
+Page 3: edit your own footage with Claude in 4 steps (HyperFrames, FFmpeg, Whisper, yt-dlp)
+
+Page 4: paid 1:1 mentorship (₹499 / 30 min) on Topmate: https://topmate.io/kaliyona_ai/2471760
 
 No API keys or tokens are included; the guide only names the environment variable.
 
